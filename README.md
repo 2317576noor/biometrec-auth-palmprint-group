@@ -27,9 +27,7 @@ Tools and Technologies
 * HTML
 * CSS
 * JavaScript
-* Python (optional)
-* OpenCV (optional)
-* NumPy (optional)
+* Python 
 
 How to Run the Project
 
